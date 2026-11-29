@@ -1,27 +1,61 @@
 <div align="center">
 
-<img src="./assets/banner.webp" alt="Pixnary Studio: Digital products, built to be remembered. A design and engineering studio for websites, apps and brands." width="100%">
+<img src="./assets/cube.png" alt="Pixnary cube" width="88">
+
+# Pixnary Studio
+
+**Digital products, _built to be remembered._**
+
+A design and engineering studio for websites, apps and brands,<br>taking your idea from first sketch to launch day and beyond.
+
+<a href="mailto:pixnarystudio.work@gmail.com?subject=New%20project%20with%20Pixnary"><img src="https://img.shields.io/badge/Start_a_project-550BFB?style=for-the-badge" alt="Start a project"></a>&nbsp;<a href="https://www.instagram.com/pixnary_studio/"><img src="https://img.shields.io/badge/@pixnary__studio-07060E?style=for-the-badge&logo=instagram&logoColor=03F091" alt="Instagram @pixnary_studio"></a>
+
+</div>
 
 <br>
 
-<img src="./assets/h-work.webp" alt="Products we've shipped, and the people who love them." width="100%">
+### Products we've shipped
 
-<img src="./assets/project-camlab.webp" alt="camLab: script in, narrated video out, rendered on any machine you own." width="100%">
+<table>
+  <tr>
+    <td align="center"><img src="./assets/camlab.png" width="40" alt="camLab"></td>
+    <td><b>camLab</b></td>
+    <td>Script in, narrated video out, rendered on any machine you own.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/assistant.png" width="40" alt="assistant"></td>
+    <td><b>assistant</b></td>
+    <td>Every task from Slack, Plane and Claude in one place, with pull requests raised for you.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/datacomb.png" width="40" alt="DataComb"></td>
+    <td><b>DataComb</b></td>
+    <td>One app backend across many Firebase accounts, behind a single API.</td>
+  </tr>
+</table>
 
-<img src="./assets/project-assistant.webp" alt="assistant: every task from Slack, Plane and Claude in one place, with pull requests raised for you." width="100%">
+### What we do
 
-<img src="./assets/project-datacomb.webp" alt="DataComb: one app backend across many Firebase accounts, behind a single API." width="100%">
+<table>
+  <tr><td><b>AI automation</b></td><td>Intelligent workflows on local ML models and pattern recognition.</td></tr>
+  <tr><td><b>Automated data workflows</b></td><td>Scraping, crawling and GIS pipelines that run on their own.</td></tr>
+  <tr><td><b>App development</b></td><td>iOS and Android, one codebase.</td></tr>
+  <tr><td><b>Web development</b></td><td>Next.js · React · TypeScript</td></tr>
+  <tr><td><b>UI/UX design</b></td><td>Figma · Framer · Blender · Illustrator</td></tr>
+  <tr><td><b>Branding</b></td><td>Marks and identities people remember.</td></tr>
+  <tr><td><b>Scalable backends</b></td><td>System design and complex data processing, built to grow.</td></tr>
+  <tr><td><b>3D &amp; motion</b></td><td>Renders and scroll animation.</td></tr>
+</table>
 
-<br><br>
+<br>
 
-<img src="./assets/services.webp" alt="Everything you need to launch, under one roof: AI automation, automated data workflows, app development, UI/UX design, branding, scalable backends, 3D and motion, web development." width="100%">
+<div align="center">
 
-<br><br>
+**Let's build something _people remember._**<br>
+<sub>Websites, apps and brands for teams who want to grow. Tell us what you're building.</sub>
 
-<img src="./assets/footer.webp" alt="Let's build something people remember." width="100%">
+<br>
 
-<a href="mailto:pixnarystudio.work@gmail.com?subject=New%20project%20with%20Pixnary"><img src="./assets/btn-project.webp" alt="Start a project" height="64"></a>&nbsp;<a href="https://www.instagram.com/pixnary_studio/"><img src="./assets/btn-instagram.webp" alt="Instagram @pixnary_studio" height="64"></a>
-
-<sub>© 2026 Pixnary Studio · Designing digital experiences people remember.</sub>
+<sub>© 2026 Pixnary Studio</sub>
 
 </div>
