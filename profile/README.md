@@ -1,61 +1,62 @@
-<div align="center">
-
-<img src="./assets/cube.png" alt="Pixnary cube" width="88">
-
-# Pixnary Studio
-
-**Digital products, _built to be remembered._**
-
-A design and engineering studio for websites, apps and brands,<br>taking your idea from first sketch to launch day and beyond.
-
-<a href="mailto:pixnarystudio.work@gmail.com?subject=New%20project%20with%20Pixnary"><img src="https://img.shields.io/badge/Start_a_project-550BFB?style=for-the-badge" alt="Start a project"></a>&nbsp;<a href="https://www.instagram.com/pixnary_studio/"><img src="https://img.shields.io/badge/@pixnary__studio-07060E?style=for-the-badge&logo=instagram&logoColor=03F091" alt="Instagram @pixnary_studio"></a>
-
-</div>
-
-<br>
-
-### Products we've shipped
+<img src="./assets/banner.webp" alt="Pixnary Studio: Digital products, built to be remembered." width="100%">
 
 <table>
   <tr>
-    <td align="center"><img src="./assets/camlab.png" width="40" alt="camLab"></td>
-    <td><b>camLab</b></td>
-    <td>Script in, narrated video out, rendered on any machine you own.</td>
+    <td width="66%" valign="middle">
+      <h3>Hey, we're Pixnary Studio</h3>
+      <p><b>A design and engineering studio</b> for websites, apps and brands, from first sketch to launch day.</p>
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <img src="./assets/logo.png" alt="Pixnary cube" width="160">
+    </td>
   </tr>
+</table>
+
+<img src="./assets/strip.png" alt="" width="100%">
+
+### Some of our projects
+
+<table>
   <tr>
-    <td align="center"><img src="./assets/assistant.png" width="40" alt="assistant"></td>
-    <td><b>assistant</b></td>
-    <td>Every task from Slack, Plane and Claude in one place, with pull requests raised for you.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/datacomb.png" width="40" alt="DataComb"></td>
-    <td><b>DataComb</b></td>
-    <td>One app backend across many Firebase accounts, behind a single API.</td>
+    <td width="33%" valign="top">
+      <img src="./assets/camlab.png" width="44" alt="camLab"><br>
+      <b>camLab</b><br>
+      <sub>Script in, narrated video out.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/assistant.png" width="44" alt="assistant"><br>
+      <b>assistant</b><br>
+      <sub>Every task in one place, PRs raised for you.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/datacomb.png" width="44" alt="DataComb"><br>
+      <b>DataComb</b><br>
+      <sub>One backend across many Firebase accounts.</sub>
+    </td>
   </tr>
 </table>
 
 ### What we do
 
 <table>
-  <tr><td><b>AI automation</b></td><td>Intelligent workflows on local ML models and pattern recognition.</td></tr>
-  <tr><td><b>Automated data workflows</b></td><td>Scraping, crawling and GIS pipelines that run on their own.</td></tr>
-  <tr><td><b>App development</b></td><td>iOS and Android, one codebase.</td></tr>
-  <tr><td><b>Web development</b></td><td>Next.js · React · TypeScript</td></tr>
-  <tr><td><b>UI/UX design</b></td><td>Figma · Framer · Blender · Illustrator</td></tr>
-  <tr><td><b>Branding</b></td><td>Marks and identities people remember.</td></tr>
-  <tr><td><b>Scalable backends</b></td><td>System design and complex data processing, built to grow.</td></tr>
-  <tr><td><b>3D &amp; motion</b></td><td>Renders and scroll animation.</td></tr>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/services/ai.png" width="44" alt=""><br><sub><b>AI automation</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/services/data.png" width="44" alt=""><br><sub><b>Data workflows</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/services/app.png" width="44" alt=""><br><sub><b>Apps</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/services/web.png" width="44" alt=""><br><sub><b>Web</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/services/design.png" width="44" alt=""><br><sub><b>UI/UX design</b></sub></td>
+    <td align="center"><img src="./assets/services/brand.png" width="44" alt=""><br><sub><b>Branding</b></sub></td>
+    <td align="center"><img src="./assets/services/backend.png" width="44" alt=""><br><sub><b>Backends</b></sub></td>
+    <td align="center"><img src="./assets/services/motion.png" width="44" alt=""><br><sub><b>3D &amp; motion</b></sub></td>
+  </tr>
 </table>
 
-<br>
+<img src="./assets/strip.png" alt="" width="100%">
 
 <div align="center">
 
-**Let's build something _people remember._**<br>
-<sub>Websites, apps and brands for teams who want to grow. Tell us what you're building.</sub>
-
-<br>
-
-<sub>© 2026 Pixnary Studio</sub>
+**Let's build something _people remember._**
 
 </div>
