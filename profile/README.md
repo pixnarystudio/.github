@@ -6,7 +6,7 @@
 
 ### Some of our projects
 
-<img src="./assets/projects.webp" alt="camLab: script in, narrated video out. assistant: every task in one place, PRs raised for you. DataComb: one backend across many Firebase accounts." width="100%">
+<img src="./assets/projects.webp" alt="camLab: script in, narrated video out. vBot: your work, your control. Local-first project management. DataComb: one backend across many Firebase accounts." width="100%">
 
 ### What we do
 
